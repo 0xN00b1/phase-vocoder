@@ -1,0 +1,16 @@
+### `.gitignore`
+
+```gitignore
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+*.exe
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated test outputs
+output.wav
