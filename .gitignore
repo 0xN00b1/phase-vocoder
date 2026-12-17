@@ -5,7 +5,6 @@
 build/
 dist/
 *.spec
-*.exe
 
 # Python cache
 __pycache__/
