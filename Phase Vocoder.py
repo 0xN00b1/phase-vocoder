@@ -79,7 +79,7 @@ def ifft(x, _top=True):
 
 
 # the frame (N) need to be a power of 2 because of the algorithm used in the fft function. the bigger the frame, the better the sound quality but takes more processing power.
-N = 4096
+N = 1024
 
 def hanning(x):
     out = []
