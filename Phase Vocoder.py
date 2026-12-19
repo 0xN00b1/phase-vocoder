@@ -79,7 +79,7 @@ def ifft(x, _top=True):
 
 
 # the frame (N) need to be a power of 2 because of the algorithm used in the fft function. the bigger the frame, the better the sound quality but takes more processing power.
-N = 5120
+N = 4096
 
 def hanning(x):
     out = []
@@ -332,5 +332,5 @@ if __name__ == "__main__":
     print(f"Shifting pitch by factor {pitch_factor} (preserving duration)...")
     shifted_signal = pitch_shift(signal, N, H, pitch_factor)
 
-    save_wav(output_path, shifted_signal, fs)
+    save_wav(output_path, shifted_signal, sample_rate)
     print(f"Saved '{output_path}' ({len(shifted_signal)} samples, {len(shifted_signal) / sample_rate:.2f}s).")
